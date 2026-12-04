@@ -53,7 +53,7 @@ for c in range(1, 9):
 # were found by transcribing the recording and matching the \s titles in
 # "05 Bilquis.txt"; each is the middle of the pause.
 BLQ_SRC = "bilqis/Malka Balkes Audio.mp3"
-BLQ_CUTS = [0.0, 82.98, 141.52, 276.48, 365.65, 428.14, 550.18, None]
+BLQ_CUTS = [0.0, 80.22, 141.52, 276.48, 365.65, 428.14, 550.18, None]
 BLQ = {c: [(BLQ_SRC, BLQ_CUTS[c], BLQ_CUTS[c + 1])] for c in range(7)}
 
 # --- Maryam (MRY) ----------------------------------------------------------------
