@@ -1,0 +1,7 @@
+# GitHub Pages (Jekyll) settings for https://noorehidait.github.io/audio/
+# The site only serves audio to the apps. Notes and scripts stay in the repo
+# but are not published.
+exclude:
+  - "**/*.md"
+  - "**/*.py"
+  - "**/*.txt"
