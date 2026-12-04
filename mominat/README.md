@@ -28,7 +28,7 @@ The app downloads the files from `https://noorehidait.github.io/audio/mominat/`.
 
 ### How each story is built
 
-- **Hawa (EVE).** Chapters 1–7 are cut from the full recording `hawa/Hawa Audio 26 Feb updated.mp3` (99 kbps). The per-chapter files in `hawa/` are only 48 kbps. Each cut point is where the matching per-chapter file starts. Chapter 0 is the first 4.55 s of the full recording, then the Qur'an recitation (`Hawa 0 - Surat Bqarah Ayat 35 SRK.mp3`), then the rest of the intro. That is the same layout as `Hawa 0 - combined.mp3`.
+- **Hawa (EVE).** Chapters 1–7 are cut from the full recording `hawa/Hawa Audio 26 Feb updated.mp3` (99 kbps). The per-chapter files in `hawa/` are only 48 kbps. Each cut point is where the matching per-chapter file starts. Chapter 0 is the intro from the full recording (to 110.359 s), then `Hawa 0 - Surat Bqarah Ayat 35 SRK.mp3` (the ayah reference, the Arabic recitation and its translation). That is the order the app's text has them in. `Hawa 0 - combined.mp3` puts the recitation 4.55 s from the start instead, which doesn't match the text.
 - **Sara (SAR) and Hajar (HGR).** Each file is re-encoded from the matching file in `sara/` or `hagrah/`. `SAR-00a` and `SAR-00b` are the two halves of `SAR-00` and aren't used.
 - **Ruth (RTH).** Chapter 0 is `R- 00.mp3` followed by `R- 00 Qurani and SRK.mp3`. That is the same as `R- 00 combined.mp3`, which is only 48 kbps. Chapters 1–8 come from `R- 01` to `R- 08`.
 - **Bilquis (BLQ).** `bilqis/Malka Balkes Audio.mp3` is one recording of the whole story. It's cut into pages in the pause before each chapter title is read, at 82.98, 141.52, 276.48, 365.65, 428.14 and 550.18 s. The cut points were found by transcribing the recording and matching the `\s` titles in `05 Bilquis.txt`.

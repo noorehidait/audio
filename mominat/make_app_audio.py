@@ -25,13 +25,15 @@ ENCODE = ["-ac", "1", "-ar", "44100", "-c:a", "aac", "-b:a", "48k",
 # --- Hawa (EVE) ---------------------------------------------------------------
 # Chapters 1-7 are cut from the full 99 kbps recording, which is better than the
 # 48 kbps per-chapter files in hawa/. The offsets were found by matching each
-# per-chapter file against the full recording. Chapter 0 is the intro with the
-# Qur'an recitation (Al-Baqarah 2:35) spliced in 4.55 s from the start, as in
-# hawa/"Hawa 0 - combined.mp3".
+# per-chapter file against the full recording. Chapter 0 is the intro reading
+# followed by the recitation file, which holds the "Surat al-Baqarah ayah 35"
+# line, the Arabic and its Saraiki translation: the order the app's text has
+# them in. (SAB's hawa/"Hawa 0 - combined.mp3" put the recitation 4.55 s from
+# the start instead, which the app's timing cannot follow.)
 HAWA_FULL = "hawa/Hawa Audio 26 Feb updated.mp3"
 HAWA_RECITE = "hawa/Hawa 0 - Surat Bqarah Ayat 35 SRK.mp3"
 HAWA_CUTS = [0.0, 110.359, 315.291, 353.267, 468.681, 706.063, 903.628, 944.756, None]
-EVE = {0: [(HAWA_FULL, 0.0, 4.55), (HAWA_RECITE, 0.0, None), (HAWA_FULL, 4.55, 110.359)]}
+EVE = {0: [(HAWA_FULL, 0.0, 110.359), (HAWA_RECITE, 0.0, None)]}
 for c in range(1, 8):
     EVE[c] = [(HAWA_FULL, HAWA_CUTS[c], HAWA_CUTS[c + 1])]
 
